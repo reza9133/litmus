@@ -1,0 +1,10 @@
+node_modules/
+artifacts/
+.genvmroot/
+.pytest_cache/
+__pycache__/
+*.pyc
+.env
+# dry-run reports are throw-away; the Studionet reports are submission evidence and must be committed
+reports/live_e2e_dryrun_*
+.venv/
